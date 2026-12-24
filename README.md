@@ -47,6 +47,7 @@ A curated directory of useful, inspiring, and trustworthy websites for learning,
 - **[freeCodeCamp](https://www.freecodecamp.org/)** — Free interactive lessons, projects, and certifications in programming and computer science.
 - **[GitHub](https://github.com/)** — Code hosting, review, Actions, and collaboration for software projects.
 - **[Hacker News](https://news.ycombinator.com/)** — Tech, startup, and programming discussions from the Y Combinator community.
+- **[IsDownNow](https://isdownnow.com/)** — Free real-time website and server status checker with a live internet outage map, service status, and 24-hour report history across 3,300+ popular online platforms.
 - **[LeetCode](https://leetcode.com/)** — Algorithm, data-structure, and SQL practice for interviews and contests.
 - **[MDN Web Docs](https://developer.mozilla.org/)** — Reference and guides for HTML, CSS, JavaScript, and web APIs.
 - **[Refactoring Guru](https://refactoring.guru/)** — Illustrated catalog of design patterns, anti-patterns, and refactorings.
