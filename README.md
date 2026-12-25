@@ -211,6 +211,7 @@ Six places that show what this list is about:
 - **[JSON Formatter](https://jsonformatter.org/)** — Format, validate, and minify JSON in the browser.
 - **[PDF24](https://www.pdf24.org/en/)** — Free browser and desktop tools for merging, converting, and editing PDFs.
 - **[QR Code Monkey](https://www.qrcode-monkey.com/)** — Custom QR code generator with high-resolution export options.
+- **[RandomMovie](https://randommovie.app/)** — Free, no-login random movie and TV picker with genre, decade, and streaming filters, group swipe rooms, and a daily movie quiz.
 - **[Speedtest by Ookla](https://www.speedtest.net/)** — Measure internet connection speed, latency, and jitter.
 - **[Squoosh](https://squoosh.app/)** — Browser-based image compression with visual quality comparison.
 - **[Time and Date](https://www.timeanddate.com/)** — World clocks, calendars, time zones, and sun and moon data.
