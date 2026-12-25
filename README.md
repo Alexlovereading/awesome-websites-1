@@ -206,6 +206,7 @@ Six places that show what this list is about:
 - **[Archive.today](https://archive.ph/)** — Save and view snapshots of web pages, including ones that change or disappear.
 - **[CloudConvert](https://cloudconvert.com/)** — Convert documents, images, audio, video, and more between formats.
 - **[DeepL](https://www.deepl.com/translator)** — Machine translation and writing tools known for natural-sounding output.
+- **[Free Printer Test Page](https://freeprintertestpage.com/)** — Free browser generator for color, CMYK, and black nozzle-check printer test PDFs in A4 and US Letter with no signup.
 - **[Health Vietnam](https://healthvietnam.com/)** — Free browser-private clinical calculators, 52 evidence-based health quizzes, localized medical methodology guides, and a 134,700+ Vietnam medical facility directory with Zero-PHI guarantees and zero-auth remote MCP.
 - **[IT-Tools](https://it-tools.tech/)** — Open-source collection of handy developer and everyday utilities in the browser.
 - **[JSON Formatter](https://jsonformatter.org/)** — Format, validate, and minify JSON in the browser.
