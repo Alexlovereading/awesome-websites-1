@@ -215,6 +215,7 @@ Six places that show what this list is about:
 - **[Squoosh](https://squoosh.app/)** — Browser-based image compression with visual quality comparison.
 - **[Time and Date](https://www.timeanddate.com/)** — World clocks, calendars, time zones, and sun and moon data.
 - **[Transform Tools](https://transform.tools/)** — Convert between JSON, TypeScript, GraphQL, HTML, and many other formats.
+- **[True Cost Calculator (Is It Worth Buying)](https://isitworthbuying.org/tools/true-cost-calculator/)** — Free browser-local calculator for 3-year D2C ownership cost, checkout upsells, return-shipping risk, and cost-per-use with zero cookies or affiliate links.
 - **[Wayback Machine](https://web.archive.org/)** — Browse archived versions of web pages from the Internet Archive.
 - **[Wolfram Alpha](https://www.wolframalpha.com/)** — Computational answers for math, science, geography, and everyday questions.
 - **[XE Currency Converter](https://www.xe.com/currencyconverter/)** — Live exchange rates and a straightforward currency converter.
