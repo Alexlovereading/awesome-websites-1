@@ -1,13 +1,14 @@
+
 <div align="center">
-  <img src="assets/hero.svg" width="100%" alt="Awesome Websites — 139 hand-picked sites in 10 categories, curated by @kevxcode. Curated, not exhaustive." />
+  <img src="assets/hero.svg" width="100%" alt="Awesome Websites — 141 hand-picked sites in 10 categories, curated by @kevxcode. Curated, not exhaustive." />
 </div>
 
-A hand-curated directory of **139** useful, inspiring and trustworthy websites for learning, building, creating and exploring — sorted into ten clear categories, every link chosen on purpose.
+A hand-curated directory of **141** useful, inspiring and trustworthy websites for learning, building, creating and exploring — sorted into ten clear categories, every link chosen on purpose.
 
 > [!NOTE]
 > **Curated, not exhaustive.** Every entry was chosen for quality and utility. Sections are sorted alphabetically. Some sites offer optional paid plans or limited free tiers, and every link is direct and non-affiliate.
 
-**Browse online:** [kevxcode.github.io/awesome-websites](https://kevxcode.github.io/awesome-websites/) — a searchable, filterable view of all 139 sites with category filters and instant search. External links are checked weekly by the [Link check](.github/workflows/link-check.yml) workflow.
+**Browse online:** [kevxcode.github.io/awesome-websites](https://kevxcode.github.io/awesome-websites/) — a searchable, filterable view of all 141 sites with category filters and instant search. External links are checked weekly by the [Link check](.github/workflows/link-check.yml) workflow.
 
 ## Contents
 
@@ -20,10 +21,10 @@ A hand-curated directory of **139** useful, inspiring and trustworthy websites f
 | 05 | [Productivity & Collaboration](#productivity--collaboration) | Note-taking, planning, whiteboards, and research organizers. | 16 |
 | 06 | [Privacy & Security](#privacy--security) | Practical tools and trusted guidance for staying safer online. | 12 |
 | 07 | [News, Ideas & Long Reads](#news-ideas--long-reads) | Reporting, analysis, and essays worth making time for. | 19 |
-| 08 | [Utilities & Everyday Tools](#utilities--everyday-tools) | Small browser tools that solve common problems quickly. | 15 |
+| 08 | [Utilities & Everyday Tools](#utilities--everyday-tools) | Small browser tools that solve common problems quickly. | 16 |
 | 09 | [Open Source & Communities](#open-source--communities) | Places to host code, discover projects, and learn from other builders. | 10 |
-| 10 | [Maps, Travel & Exploration](#maps-travel--exploration) | Maps, routes, weather, and guides for navigating the world. | 9 |
-| | **Total** | **Ten categories, one carefully kept list** | **139** |
+| 10 | [Maps, Travel & Exploration](#maps-travel--exploration) | Maps, routes, weather, and guides for navigating the world. | 10 |
+| | **Total** | **Ten categories, one carefully kept list** | **141** |
 
 ## Start here
 
@@ -212,6 +213,7 @@ Six places that show what this list is about:
 - **[JSON Formatter](https://jsonformatter.org/)** — Format, validate, and minify JSON in the browser.
 - **[PDF24](https://www.pdf24.org/en/)** — Free browser and desktop tools for merging, converting, and editing PDFs.
 - **[QR Code Monkey](https://www.qrcode-monkey.com/)** — Custom QR code generator with high-resolution export options.
+- **[RandomMovie](https://randommovie.app/)** — Free, no-login random movie and TV picker with genre, decade, and streaming filters, group swipe rooms, and a daily movie quiz.
 - **[Speedtest by Ookla](https://www.speedtest.net/)** — Measure internet connection speed, latency, and jitter.
 - **[Squoosh](https://squoosh.app/)** — Browser-based image compression with visual quality comparison.
 - **[Time and Date](https://www.timeanddate.com/)** — World clocks, calendars, time zones, and sun and moon data.
@@ -227,41 +229,4 @@ Six places that show what this list is about:
 
 *Places to host code, discover projects, and learn from other builders.*
 
-- **[AlternativeTo](https://alternativeto.net/)** — Crowdsourced lists of alternatives to popular apps and services.
-- **[Codeberg](https://codeberg.org/)** — Community-driven Git hosting for free and open-source projects.
-- **[DEV Community](https://dev.to/)** — Blogging and discussion platform for developers.
-- **[Free Software Foundation](https://www.fsf.org/)** — Nonprofit defending software freedom and GNU licenses.
-- **[GitLab](https://gitlab.com/)** — DevOps platform with code hosting, CI/CD, and an open-source core.
-- **[Lobsters](https://lobste.rs/)** — Computing and technology link-sharing community with thoughtful discussion.
-- **[Open Source Initiative](https://opensource.org/)** — Steward of the Open Source Definition and license community.
-- **[Product Hunt](https://www.producthunt.com/)** — Daily leaderboard of new products, apps, and tools.
-- **[SourceHut](https://sr.ht/)** — Lightweight, minimalist code hosting and collaboration suite.
-- **[Stack Exchange](https://stackexchange.com/)** — Network of expert Q&A communities, from cooking to mathematics.
-
-<p align="right"><sub><a href="#contents">↑ Back to contents</a></sub></p>
-
-## Maps, Travel & Exploration
-
-*Maps, routes, weather, and guides for navigating the world.*
-
-- **[AllTrails](https://www.alltrails.com/)** — Trail maps, reviews, and guides for hiking and the outdoors.
-- **[Flightradar24](https://www.flightradar24.com/)** — Live flight tracking with aircraft details and global traffic maps.
-- **[Google Earth](https://earth.google.com/web/)** — Explore satellite imagery, 3D terrain, and maps of the planet.
-- **[OpenStreetMap](https://www.openstreetmap.org/)** — The free, editable map of the world built by contributors.
-- **[Rome2Rio](https://www.rome2rio.com/)** — Discover routes and transport options between cities and countries.
-- **[Seat61](https://www.seat61.com/)** — Mark Smith's comprehensive guide to train travel in Europe and beyond.
-- **[SunCalc](https://www.suncalc.org/)** — Interactive sun and moon calculator for any location and date.
-- **[Wikivoyage](https://www.wikivoyage.org/)** — Free, collaborative travel guide with practical destination information.
-- **[Windy](https://www.windy.com/)** — Interactive weather maps with wind, rain, waves, and forecast layers.
-
-<p align="right"><sub><a href="#contents">↑ Back to contents</a></sub></p>
-
-## Contributing
-
-Spotted a dead link or know a site that deserves a place here? Open an issue or a pull request in [kevxcode/awesome-websites](https://github.com/kevxcode/awesome-websites). Additions should fit an existing category, sit in alphabetical order, and link directly to the site. Quality over quantity.
-
-## About
-
-Curated and maintained by [@kevxcode](https://github.com/kevxcode).
-
-<div align="center"><sub>139 sites · 10 categories · 0 affiliate links</sub></div>
+- **[AlternativeTo](https://alternativeto.net/)** — Crowdsourced lists of alternatives to
