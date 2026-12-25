@@ -209,6 +209,7 @@ Six places that show what this list is about:
 - **[DeepL](https://www.deepl.com/translator)** — Machine translation and writing tools known for natural-sounding output.
 - **[Free Printer Test Page](https://freeprintertestpage.com/)** — Free browser generator for color, CMYK, and black nozzle-check printer test PDFs in A4 and US Letter with no signup.
 - **[Health Vietnam](https://healthvietnam.com/)** — Free browser-private clinical calculators, 52 evidence-based health quizzes, localized medical methodology guides, and a 134,700+ Vietnam medical facility directory with Zero-PHI guarantees and zero-auth remote MCP.
+- **[Indemnité 2027](https://indemnite2027.com/)** — Free browser-private French severance and rupture conventionnelle net-pay calculator comparing 2026 statutory rules with the PLF 2027 1 PASS social cap, including CSG/CRDS at 9.7%, CGI Art. 80 duodecies exemptions, and Art. 163-0 A quotient tax; MIT-licensed reference formulas.
 - **[IT-Tools](https://it-tools.tech/)** — Open-source collection of handy developer and everyday utilities in the browser.
 - **[JSON Formatter](https://jsonformatter.org/)** — Format, validate, and minify JSON in the browser.
 - **[PDF24](https://www.pdf24.org/en/)** — Free browser and desktop tools for merging, converting, and editing PDFs.
