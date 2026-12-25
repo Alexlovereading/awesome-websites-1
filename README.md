@@ -1,21 +1,47 @@
-# Awesome Websites
+<div align="center">
+  <img src="assets/hero.svg" width="100%" alt="Awesome Websites — 139 hand-picked sites in 10 categories, curated by @kevxcode. Curated, not exhaustive." />
+</div>
 
-A curated directory of useful, inspiring, and trustworthy websites for learning, building, creating, and exploring.
+A hand-curated directory of **139** useful, inspiring and trustworthy websites for learning, building, creating and exploring — sorted into ten clear categories, every link chosen on purpose.
 
+> [!NOTE]
 > **Curated, not exhaustive.** Every entry was chosen for quality and utility. Sections are sorted alphabetically. Some sites offer optional paid plans or limited free tiers, and every link is direct and non-affiliate.
 
 ## Contents
 
-- [Learning & Research](#learning--research)
-- [Developer Tools & Practice](#developer-tools--practice)
-- [Design, Typography & Visual Assets](#design-typography--visual-assets)
-- [AI & Data](#ai--data)
-- [Productivity & Collaboration](#productivity--collaboration)
-- [Privacy & Security](#privacy--security)
-- [News, Ideas & Long Reads](#news-ideas--long-reads)
-- [Utilities & Everyday Tools](#utilities--everyday-tools)
-- [Open Source & Communities](#open-source--communities)
-- [Maps, Travel & Exploration](#maps-travel--exploration)
+| # | Category | What you'll find | Sites |
+| :---: | :--- | :--- | ---: |
+| 01 | [Learning & Research](#learning--research) | Free courses, reference works, and primary sources for curious minds. | 12 |
+| 02 | [Developer Tools & Practice](#developer-tools--practice) | Documentation, playgrounds, and communities for people who build software. | 18 |
+| 03 | [Design, Typography & Visual Assets](#design-typography--visual-assets) | Inspiration, colors, type, icons, and free media for visual work. | 15 |
+| 04 | [AI & Data](#ai--data) | Assistants, learning resources, datasets, and tools for working with models and data. | 13 |
+| 05 | [Productivity & Collaboration](#productivity--collaboration) | Note-taking, planning, whiteboards, and research organizers. | 16 |
+| 06 | [Privacy & Security](#privacy--security) | Practical tools and trusted guidance for staying safer online. | 12 |
+| 07 | [News, Ideas & Long Reads](#news-ideas--long-reads) | Reporting, analysis, and essays worth making time for. | 19 |
+| 08 | [Utilities & Everyday Tools](#utilities--everyday-tools) | Small browser tools that solve common problems quickly. | 15 |
+| 09 | [Open Source & Communities](#open-source--communities) | Places to host code, discover projects, and learn from other builders. | 10 |
+| 10 | [Maps, Travel & Exploration](#maps-travel--exploration) | Maps, routes, weather, and guides for navigating the world. | 9 |
+| | **Total** | **Ten categories, one carefully kept list** | **139** |
+
+## Start here
+
+Six places that show what this list is about:
+
+| Site | Category | Why it stands out |
+| :--- | :--- | :--- |
+| **[MDN Web Docs](https://developer.mozilla.org/)** | Developer Tools & Practice | The reference for how the web actually works. |
+| **[Internet Archive](https://archive.org/)** | Learning & Research | A nonprofit library keeping the web's memory alive. |
+| **[Obsidian](https://obsidian.md/)** | Productivity & Collaboration | Local-first Markdown notes you actually own. |
+| **[Privacy Guides](https://www.privacyguides.org/)** | Privacy & Security | Clear, community-maintained advice instead of fear. |
+| **[Hugging Face](https://huggingface.co/)** | AI & Data | Open models, datasets, and demos in one place. |
+| **[IT-Tools](https://it-tools.tech/)** | Utilities & Everyday Tools | Dozens of everyday developer utilities in the browser. |
+
+## How this list is curated
+
+- **Useful first.** Every site earns its place by helping you learn, build, create, or explore — no filler, no SEO farms, no duplicates.
+- **Trustworthy by default.** Links go straight to the site: no affiliate parameters, no sponsored placements, no tracking of our own.
+- **Alphabetical, not ranked.** Sections and entries are sorted A–Z, so nothing is buried by bias or hype.
+- **Free to start.** Every site is usable for free; some offer optional paid plans or limited free tiers.
 
 ## Learning & Research
 
@@ -33,6 +59,8 @@ A curated directory of useful, inspiring, and trustworthy websites for learning,
 - **[Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/)** — Peer-reviewed reference articles on philosophy and its history.
 - **[Wikipedia](https://www.wikipedia.org/)** — Collaborative encyclopedia with millions of articles in hundreds of languages.
 - **[Wolfram MathWorld](https://mathworld.wolfram.com/)** — Extensive mathematics reference covering formulas, concepts, and biographies.
+
+<p align="right"><sub><a href="#contents">↑ Back to contents</a></sub></p>
 
 ## Developer Tools & Practice
 
@@ -57,6 +85,8 @@ A curated directory of useful, inspiring, and trustworthy websites for learning,
 - **[The Odin Project](https://www.theodinproject.com/)** — Free, project-based full-stack web development curriculum.
 - **[web.dev](https://web.dev/)** — Google's articles, courses, and guidance for modern web development.
 
+<p align="right"><sub><a href="#contents">↑ Back to contents</a></sub></p>
+
 ## Design, Typography & Visual Assets
 
 *Inspiration, colors, type, icons, and free media for visual work.*
@@ -77,6 +107,8 @@ A curated directory of useful, inspiring, and trustworthy websites for learning,
 - **[TinyPNG](https://tinypng.com/)** — Smart lossy compression for PNG, JPEG, and WebP images.
 - **[Unsplash](https://unsplash.com/)** — High-quality photography free to use under the Unsplash License.
 
+<p align="right"><sub><a href="#contents">↑ Back to contents</a></sub></p>
+
 ## AI & Data
 
 *Assistants, learning resources, datasets, and tools for working with models and data.*
@@ -94,6 +126,8 @@ A curated directory of useful, inspiring, and trustworthy websites for learning,
 - **[Ollama](https://ollama.com/)** — Run and manage open-weight language models locally.
 - **[Perplexity](https://www.perplexity.ai/)** — AI answer engine that cites sources from the live web.
 - **[TensorFlow Playground](https://playground.tensorflow.org/)** — Interactive visual experiments for learning how neural networks work.
+
+<p align="right"><sub><a href="#contents">↑ Back to contents</a></sub></p>
 
 ## Productivity & Collaboration
 
@@ -116,6 +150,8 @@ A curated directory of useful, inspiring, and trustworthy websites for learning,
 - **[Trello](https://trello.com/)** — Visual Kanban boards for organizing tasks and workflows.
 - **[Zotero](https://www.zotero.org/)** — Free reference manager for collecting, citing, and sharing research sources.
 
+<p align="right"><sub><a href="#contents">↑ Back to contents</a></sub></p>
+
 ## Privacy & Security
 
 *Practical tools and trusted guidance for staying safer online.*
@@ -132,6 +168,8 @@ A curated directory of useful, inspiring, and trustworthy websites for learning,
 - **[Terms of Service; Didn't Read](https://tosdr.org/)** — Crowdsourced grades and summaries of website terms of service.
 - **[URLScan.io](https://urlscan.io/)** — Scan websites and inspect domains, redirects, and security details.
 - **[VirusTotal](https://www.virustotal.com/)** — Analyze suspicious files and URLs against dozens of security engines.
+
+<p align="right"><sub><a href="#contents">↑ Back to contents</a></sub></p>
 
 ## News, Ideas & Long Reads
 
@@ -157,6 +195,8 @@ A curated directory of useful, inspiring, and trustworthy websites for learning,
 - **[The Verge](https://www.theverge.com/)** — Technology, science, and culture news.
 - **[Wait But Why](https://waitbutwhy.com/)** — Deep-dive posts on science, technology, and human behavior.
 
+<p align="right"><sub><a href="#contents">↑ Back to contents</a></sub></p>
+
 ## Utilities & Everyday Tools
 
 *Small browser tools that solve common problems quickly.*
@@ -177,6 +217,8 @@ A curated directory of useful, inspiring, and trustworthy websites for learning,
 - **[Wolfram Alpha](https://www.wolframalpha.com/)** — Computational answers for math, science, geography, and everyday questions.
 - **[XE Currency Converter](https://www.xe.com/currencyconverter/)** — Live exchange rates and a straightforward currency converter.
 
+<p align="right"><sub><a href="#contents">↑ Back to contents</a></sub></p>
+
 ## Open Source & Communities
 
 *Places to host code, discover projects, and learn from other builders.*
@@ -192,6 +234,8 @@ A curated directory of useful, inspiring, and trustworthy websites for learning,
 - **[SourceHut](https://sr.ht/)** — Lightweight, minimalist code hosting and collaboration suite.
 - **[Stack Exchange](https://stackexchange.com/)** — Network of expert Q&A communities, from cooking to mathematics.
 
+<p align="right"><sub><a href="#contents">↑ Back to contents</a></sub></p>
+
 ## Maps, Travel & Exploration
 
 *Maps, routes, weather, and guides for navigating the world.*
@@ -205,3 +249,15 @@ A curated directory of useful, inspiring, and trustworthy websites for learning,
 - **[SunCalc](https://www.suncalc.org/)** — Interactive sun and moon calculator for any location and date.
 - **[Wikivoyage](https://www.wikivoyage.org/)** — Free, collaborative travel guide with practical destination information.
 - **[Windy](https://www.windy.com/)** — Interactive weather maps with wind, rain, waves, and forecast layers.
+
+<p align="right"><sub><a href="#contents">↑ Back to contents</a></sub></p>
+
+## Contributing
+
+Spotted a dead link or know a site that deserves a place here? Open an issue or a pull request in [kevxcode/awesome-websites](https://github.com/kevxcode/awesome-websites). Additions should fit an existing category, sit in alphabetical order, and link directly to the site. Quality over quantity.
+
+## About
+
+Curated and maintained by [@kevxcode](https://github.com/kevxcode).
+
+<div align="center"><sub>139 sites · 10 categories · 0 affiliate links</sub></div>
