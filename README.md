@@ -7,6 +7,8 @@ A hand-curated directory of **139** useful, inspiring and trustworthy websites f
 > [!NOTE]
 > **Curated, not exhaustive.** Every entry was chosen for quality and utility. Sections are sorted alphabetically. Some sites offer optional paid plans or limited free tiers, and every link is direct and non-affiliate.
 
+**Browse online:** [kevxcode.github.io/awesome-websites](https://kevxcode.github.io/awesome-websites/) — a searchable, filterable view of all 139 sites with category filters and instant search. External links are checked weekly by the [Link check](.github/workflows/link-check.yml) workflow.
+
 ## Contents
 
 | # | Category | What you'll find | Sites |
