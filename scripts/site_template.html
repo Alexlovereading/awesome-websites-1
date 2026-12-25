@@ -1,0 +1,518 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Awesome Websites — hand-curated directory</title>
+<meta name="description" content="A hand-curated directory of useful, inspiring and trustworthy websites — searchable across ten clear categories. Every link direct and non-affiliate.">
+<meta name="theme-color" content="#0c2b21">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e2f24'/%3E%3Cpath d='M32 11l6.2 14.8L53 32l-14.8 6.2L32 53l-6.2-14.8L11 32l14.8-6.2z' fill='%23f0c56a'/%3E%3C/svg%3E">
+<style>
+:root{
+  --bg1:#143d2e;--bg2:#0c2b21;--bg3:#071b15;
+  --panel:#0e2f24;--panel-2:#10352a;
+  --line:rgba(217,161,59,.32);--line-soft:rgba(217,161,59,.16);
+  --cream:#f8f1e1;--cream-2:#ede4d0;--body:#d3ddd4;--muted:#a9b8ae;
+  --gold:#d9a13b;--gold-l:#f0c56a;--gold-d:#b98a2e;
+  --red:#e4575f;--green:#8fd3a8;
+  --radius:16px;--max:1160px;--topbar:64px;
+  --sans:'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif;
+  --mono:'Cascadia Code','JetBrains Mono',Consolas,ui-monospace,monospace;
+  --display:Impact,Haettenschweiler,'Arial Narrow Bold','Arial Narrow',sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background-color:var(--bg2);color:var(--cream);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;
+  background-image:
+    radial-gradient(1100px 600px at 80% -10%,rgba(240,197,106,.11),transparent 60%),
+    radial-gradient(900px 520px at 6% 2%,rgba(143,211,168,.07),transparent 58%),
+    linear-gradient(170deg,var(--bg1) 0%,var(--bg2) 48%,var(--bg3) 100%);
+  background-attachment:fixed;
+}
+body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.5;background-image:radial-gradient(rgba(255,255,255,.055) 1px,transparent 1px);background-size:30px 30px}
+a{color:var(--gold-l);text-decoration:none}
+a:hover{color:var(--cream)}
+button,input{font:inherit}
+:focus-visible{outline:2px solid var(--gold-l);outline-offset:3px;border-radius:6px}
+::selection{background:rgba(240,197,106,.28);color:var(--cream)}
+.wrap{position:relative;z-index:1;width:100%;max-width:var(--max);margin:0 auto;padding:0 24px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.skip-link{position:fixed;left:16px;top:-60px;z-index:100;background:var(--gold-l);color:#122b21;padding:10px 16px;border-radius:8px;font-family:var(--mono);font-size:12px;font-weight:700;transition:top .15s}
+.skip-link:focus{top:12px;color:#122b21}
+
+/* Top bar */
+.topbar{position:sticky;top:0;z-index:60;background:rgba(9,34,26,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line-soft)}
+.topbar-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;height:var(--topbar)}
+.brand{display:inline-flex;align-items:center;gap:11px;color:var(--cream);font-family:var(--mono);font-weight:700;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap}
+.brand:hover{color:var(--cream)}
+.brand-mark{width:13px;height:13px;background:linear-gradient(135deg,var(--gold-l),var(--gold));transform:rotate(45deg);border-radius:2px;box-shadow:0 0 0 3px rgba(240,197,106,.12);flex:none}
+.topnav{display:flex;align-items:center;gap:6px}
+.topnav a{font-family:var(--mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding:8px 12px;border-radius:999px;transition:color .18s,background .18s}
+.topnav a:hover{color:var(--cream);background:rgba(240,197,106,.09)}
+.topnav .gh{border:1px solid var(--line);color:var(--gold-l);margin-left:4px}
+.topnav .gh:hover{color:var(--cream);background:rgba(240,197,106,.12)}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;padding:76px 0 50px;text-align:center}
+.hero::before{content:"";position:absolute;left:50%;top:-260px;width:900px;height:650px;transform:translateX(-50%);border-radius:50%;background:radial-gradient(closest-side,rgba(240,197,106,.16),transparent 70%);pointer-events:none}
+.hero::after{content:"";position:absolute;left:50%;top:52px;width:min(760px,88vw);height:min(760px,88vw);max-height:520px;transform:translate(-50%,-32%);border-radius:50%;border:1px solid rgba(240,197,106,.10);box-shadow:0 0 0 80px rgba(240,197,106,.025),0 0 0 160px rgba(240,197,106,.018);pointer-events:none}
+.hero-inner{position:relative;z-index:1}
+.eyebrow{display:inline-flex;align-items:center;gap:12px;margin:0 0 16px;font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-l)}
+.eyebrow::before,.eyebrow::after{content:"";width:28px;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
+.eyebrow::after{background:linear-gradient(90deg,var(--gold),transparent)}
+h1{font-family:var(--display);font-weight:400;font-size:clamp(56px,10vw,122px);line-height:.9;letter-spacing:.005em;text-transform:uppercase;margin:0 0 20px;color:var(--cream);text-shadow:0 6px 0 rgba(0,0,0,.18)}
+h1 span{color:var(--gold-l)}
+.lede{max-width:730px;margin:0 auto 26px;font-size:clamp(15.5px,1.8vw,18px);line-height:1.62;color:var(--cream-2)}
+.lede strong{color:var(--gold-l);font-family:var(--mono);font-size:.94em;font-weight:700}
+.hero-stats{display:flex;justify-content:center;flex-wrap:wrap;gap:9px;margin:0;padding:0;list-style:none}
+.hero-stats li{display:inline-flex;align-items:baseline;gap:7px;padding:7px 14px;border-radius:999px;border:1px solid var(--line-soft);background:rgba(14,47,36,.62)}
+.hero-stats strong{font-family:var(--mono);font-size:12.5px;font-weight:700;color:var(--gold-l);letter-spacing:.02em}
+.hero-stats span{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+
+/* Sticky toolbar */
+.toolbar{position:sticky;top:var(--topbar);z-index:50;background:rgba(9,34,26,.9);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft);padding:14px 0 12px;box-shadow:0 12px 30px rgba(0,0,0,.18)}
+.search-row{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.search-box{position:relative;flex:1 1 420px;max-width:720px}
+.search-box svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);width:16px;height:16px;color:var(--gold-l);pointer-events:none}
+#search{width:100%;height:44px;border-radius:12px;border:1px solid var(--line);background:rgba(8,31,24,.9);color:var(--cream);padding:0 86px 0 42px;font-size:15px;transition:border-color .18s,box-shadow .18s;appearance:none}
+#search::placeholder{color:rgba(169,184,174,.82)}
+#search::-webkit-search-cancel-button{display:none}
+#search:hover{border-color:rgba(240,197,106,.55)}
+#search:focus{outline:none;border-color:var(--gold-l);box-shadow:0 0 0 3px rgba(240,197,106,.14)}
+.search-box kbd{position:absolute;right:14px;top:50%;transform:translateY(-50%);font-family:var(--mono);font-size:10px;font-weight:700;color:var(--muted);border:1px solid var(--line-soft);border-bottom-width:2px;border-radius:5px;padding:2px 6px;pointer-events:none;background:rgba(14,47,36,.7)}
+.clear-btn{position:absolute;right:9px;top:50%;transform:translateY(-50%);width:28px;height:28px;border-radius:50%;border:1px solid var(--line-soft);background:rgba(240,197,106,.08);color:var(--cream);font-size:18px;line-height:1;display:grid;place-items:center;cursor:pointer;padding:0;transition:background .18s,border-color .18s}
+.clear-btn:hover{background:rgba(240,197,106,.18);border-color:var(--line)}
+.results{margin:0;flex:1 1 auto;text-align:right;font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);min-width:150px}
+.results strong{color:var(--gold-l);font-weight:700}
+.chips{display:flex;gap:8px;margin-top:12px;overflow-x:auto;padding:2px 1px 4px;scrollbar-width:thin;scrollbar-color:rgba(217,161,59,.35) transparent}
+.chips::-webkit-scrollbar{height:5px}
+.chips::-webkit-scrollbar-thumb{background:rgba(217,161,59,.35);border-radius:999px}
+.chip{display:inline-flex;align-items:center;gap:7px;flex:none;border:1px solid var(--line-soft);background:rgba(14,47,36,.55);color:var(--cream-2);font-family:var(--mono);font-size:11px;letter-spacing:.02em;padding:7px 12px;border-radius:999px;cursor:pointer;white-space:nowrap;transition:background .18s,border-color .18s,color .18s,opacity .18s}
+.chip:hover{border-color:var(--line);background:rgba(240,197,106,.08);color:var(--cream)}
+.chip .count{font-size:10px;font-weight:700;color:var(--muted);background:rgba(255,255,255,.06);border-radius:999px;padding:1px 6px;min-width:20px;text-align:center}
+.chip[aria-pressed="true"]{background:var(--gold-l);border-color:var(--gold-l);color:#122b21;font-weight:700}
+.chip[aria-pressed="true"] .count{background:rgba(0,0,0,.14);color:#122b21}
+.chip.is-empty:not([aria-pressed="true"]){opacity:.5}
+
+/* Directory */
+.main-wrap{padding-top:36px;padding-bottom:44px;min-height:60vh}
+.directory{display:flex;flex-direction:column;gap:46px}
+.category{scroll-margin-top:190px}
+.cat-head{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;margin-bottom:16px;padding-bottom:13px;border-bottom:1px solid var(--line-soft)}
+.cat-title-row{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.cat-num{font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--gold-l)}
+.cat-head h2{font-size:clamp(22px,2.7vw,30px);font-weight:700;letter-spacing:-.015em;line-height:1.15;margin:0;color:var(--cream)}
+.cat-desc{margin:5px 0 0;font-size:14px;color:var(--muted);max-width:70ch}
+.cat-count{flex:none;font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);border:1px solid var(--line-soft);border-radius:999px;padding:5px 11px;background:rgba(14,47,36,.5);white-space:nowrap}
+.sites-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(325px,1fr));gap:14px}
+.site-card{position:relative;display:flex;flex-direction:column;gap:10px;padding:18px;border-radius:14px;border:1px solid var(--line-soft);background:linear-gradient(165deg,rgba(16,53,42,.82),rgba(12,41,31,.8));transition:transform .18s,border-color .18s,box-shadow .18s,background .18s;overflow:hidden}
+.site-card:hover{transform:translateY(-2px);border-color:rgba(240,197,106,.55);box-shadow:0 16px 32px rgba(0,0,0,.24);background:linear-gradient(165deg,rgba(19,63,50,.9),rgba(13,45,34,.86))}
+.site-card:focus-within{outline:2px solid var(--gold-l);outline-offset:2px}
+.site-top{display:flex;align-items:flex-start;gap:12px}
+.monogram{flex:none;width:38px;height:38px;border-radius:10px;display:grid;place-items:center;font-weight:800;font-size:16px;line-height:1;color:var(--gold-l);background:linear-gradient(145deg,rgba(240,197,106,.2),rgba(217,161,59,.06));border:1px solid rgba(217,161,59,.32);text-transform:uppercase}
+.site-heading{flex:1;min-width:0}
+.site-heading h3{margin:0;font-size:16px;font-weight:700;line-height:1.3;letter-spacing:-.005em;color:var(--cream)}
+.site-heading h3 a{color:inherit;text-decoration:none}
+.site-heading h3 a::after{content:"";position:absolute;inset:0;border-radius:14px}
+.site-heading h3 a:focus-visible{outline:none}
+.domain{display:block;margin-top:3px;font-family:var(--mono);font-size:10.5px;letter-spacing:.02em;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.site-arrow{flex:none;margin-left:auto;color:var(--gold-l);opacity:.5;font-size:15px;line-height:1.35;transition:opacity .18s,transform .18s}
+.site-card:hover .site-arrow{opacity:1;transform:translate(2px,-2px)}
+.site-desc{margin:0;font-size:13.5px;line-height:1.58;color:var(--body)}
+mark{background:rgba(240,197,106,.26);color:var(--cream);border-radius:3px;padding:0 2px}
+.empty{border:1px dashed var(--line);border-radius:18px;padding:56px 24px;text-align:center;background:rgba(12,41,31,.55)}
+.empty-icon{width:52px;height:52px;margin:0 auto 16px;border-radius:14px;display:grid;place-items:center;border:1px solid var(--line-soft);background:rgba(240,197,106,.07);color:var(--gold-l);font-family:var(--mono);font-size:20px}
+.empty h2{margin:0 0 8px;font-size:clamp(22px,2.6vw,30px);letter-spacing:-.015em;color:var(--cream)}
+.empty p{margin:0 auto 20px;max-width:52ch;color:var(--muted);font-size:14.5px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;border:1px solid var(--gold-l);background:var(--gold-l);color:#122b21;font-family:var(--mono);font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:10px 18px;cursor:pointer;transition:background .18s,transform .18s}
+.btn:hover{background:var(--cream);border-color:var(--cream);color:#122b21;transform:translateY(-1px)}
+noscript .empty{margin-top:34px}
+
+/* Footer */
+.site-footer{margin-top:20px;border-top:1px solid var(--line-soft);background:rgba(7,27,21,.6)}
+.footer-inner{display:flex;justify-content:space-between;align-items:flex-start;gap:26px;flex-wrap:wrap;padding:30px 24px 34px;font-size:13.5px;color:var(--muted)}
+.footer-inner p{margin:0 0 8px;max-width:68ch;line-height:1.65}
+.footer-inner strong{color:var(--cream)}
+.disclaimer{font-size:12.5px;color:rgba(169,184,174,.86)}
+.footer-stats{display:flex;flex-direction:column;align-items:flex-end;gap:6px;font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.footer-stats span::before{content:"·";color:var(--gold);margin-right:8px}
+.footer-bottom{border-top:1px solid rgba(217,161,59,.1);padding:0 24px 26px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:rgba(169,184,174,.75)}
+.footer-bottom a{color:var(--muted)}
+.footer-bottom a:hover{color:var(--gold-l)}
+
+/* Back to top */
+.to-top{position:fixed;right:22px;bottom:22px;z-index:55;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line);background:rgba(14,47,36,.94);color:var(--gold-l);font-size:17px;box-shadow:0 10px 26px rgba(0,0,0,.3);opacity:0;pointer-events:none;transform:translateY(8px);transition:opacity .2s,transform .2s,background .18s}
+.to-top.show{opacity:1;pointer-events:auto;transform:none}
+.to-top:hover{background:rgba(240,197,106,.16);color:var(--cream)}
+
+@media (max-width:860px){
+  :root{--topbar:58px}
+  .wrap{padding:0 16px}
+  .topnav a:not(.gh){display:none}
+  .hero{padding:50px 0 36px}
+  .hero::after{display:none}
+  .toolbar{padding:12px 0 10px}
+  .search-box{flex:1 1 100%;max-width:none}
+  .results{flex:1 1 100%;text-align:left}
+  .main-wrap{padding-top:26px}
+  .directory{gap:36px}
+  .sites-grid{grid-template-columns:1fr}
+  .site-card{padding:16px}
+  .cat-head{align-items:flex-start;flex-wrap:wrap;gap:10px}
+  .footer-inner{padding:26px 16px 28px}
+  .footer-stats{align-items:flex-start}
+  .footer-bottom{padding:0 16px 24px}
+  .to-top{right:14px;bottom:14px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition:none!important;animation:none!important}
+}
+</style>
+</head>
+<body id="top">
+<a class="skip-link" href="#directory">Skip to directory</a>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="#top" aria-label="Awesome Websites — back to top">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span>Awesome Websites</span>
+    </a>
+    <nav class="topnav" aria-label="Links">
+      <a href="#directory">Browse</a>
+      <a class="gh" href="https://github.com/kevxcode/awesome-websites" target="_blank" rel="noopener">GitHub ↗</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <p class="eyebrow">Curated, not exhaustive</p>
+      <h1>Awesome <span>Websites</span></h1>
+      <p class="lede">A hand-curated directory of <strong id="hero-total">—</strong> useful, inspiring and trustworthy websites for learning, building, creating and exploring — sorted into ten clear categories. Every link is chosen on purpose, direct and non-affiliate.</p>
+      <ul class="hero-stats" aria-label="Directory stats">
+        <li><strong id="stat-sites">—</strong><span>sites</span></li>
+        <li><strong id="stat-cats">—</strong><span>categories</span></li>
+        <li><strong>0</strong><span>affiliate links</span></li>
+        <li><strong>100%</strong><span>hand-picked</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="toolbar" id="toolbar">
+    <div class="wrap toolbar-inner">
+      <div class="search-row">
+        <div class="search-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.6-3.6"></path></svg>
+          <label class="sr-only" for="search">Search websites</label>
+          <input id="search" type="search" placeholder="Search websites…" autocomplete="off" spellcheck="false">
+          <kbd id="search-kbd" aria-hidden="true">/</kbd>
+          <button type="button" id="clear-search" class="clear-btn" aria-label="Clear search" hidden>×</button>
+        </div>
+        <p class="results" id="results" aria-live="polite"></p>
+      </div>
+      <div class="chips" id="chips" role="group" aria-label="Filter by category"></div>
+    </div>
+  </div>
+
+  <div class="wrap main-wrap">
+    <section id="directory" class="directory" aria-label="Website directory"></section>
+    <div id="empty" class="empty" hidden>
+      <div class="empty-icon" aria-hidden="true">∅</div>
+      <h2>No sites found</h2>
+      <p id="empty-text">Nothing matches the current search and category filter.</p>
+      <button type="button" class="btn" id="reset-filters">Reset filters</button>
+    </div>
+    <noscript>
+      <div class="empty">
+        <h2>JavaScript is needed for search and filters</h2>
+        <p>The full directory is available in the repository README.</p>
+        <a class="btn" href="https://github.com/kevxcode/awesome-websites">Open the list on GitHub ↗</a>
+      </div>
+    </noscript>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div>
+      <p><strong>Awesome Websites</strong> — curated and maintained by <a href="https://github.com/kevxcode" target="_blank" rel="noopener">@kevxcode</a>. Every link opens the real site directly: no affiliate parameters, no sponsored placements, no tracking of our own.</p>
+      <p class="disclaimer">Some sites offer optional paid plans or limited free tiers. Spotted a dead link or a site that deserves a place here? <a href="https://github.com/kevxcode/awesome-websites/issues" target="_blank" rel="noopener">Open an issue ↗</a></p>
+    </div>
+    <div class="footer-stats" aria-hidden="true">
+      <span id="footer-sites">— sites</span>
+      <span id="footer-cats">— categories</span>
+      <span>0 affiliate links</span>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>Awesome Websites · curated, not exhaustive</span>
+    <span><a href="https://github.com/kevxcode/awesome-websites" target="_blank" rel="noopener">kevxcode/awesome-websites ↗</a></span>
+  </div>
+</footer>
+
+<a class="to-top" id="to-top" href="#top" aria-label="Back to top">↑</a>
+
+<script type="application/json" id="sites-data">__SITES_JSON__</script>
+<script>
+(function () {
+  'use strict';
+
+  var data;
+  try {
+    data = JSON.parse(document.getElementById('sites-data').textContent);
+  } catch (err) {
+    return;
+  }
+  var categories = Array.isArray(data.categories) ? data.categories : [];
+  var totalSites = 0;
+
+  function normalize(value) {
+    return String(value).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  }
+  function escapeHtml(value) {
+    return String(value).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+  function escapeRegExp(value) {
+    return value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  }
+  function domainOf(url) {
+    try {
+      return new URL(url).hostname.replace(/^www\./, '');
+    } catch (err) {
+      return url;
+    }
+  }
+
+  var byCategory = categories.map(function (category) {
+    var sites = (category.sites || []).map(function (site) {
+      totalSites += 1;
+      var domain = domainOf(site.url);
+      return {
+        name: site.name,
+        url: site.url,
+        description: site.description,
+        domain: domain,
+        category: category.name,
+        search: normalize([site.name, site.description, domain, category.name].join(' '))
+      };
+    });
+    return sites;
+  });
+
+  var state = { query: '', category: 'all' };
+  var els = {
+    search: document.getElementById('search'),
+    clearSearch: document.getElementById('clear-search'),
+    searchKbd: document.getElementById('search-kbd'),
+    chips: document.getElementById('chips'),
+    directory: document.getElementById('directory'),
+    empty: document.getElementById('empty'),
+    emptyText: document.getElementById('empty-text'),
+    results: document.getElementById('results'),
+    reset: document.getElementById('reset-filters'),
+    toTop: document.getElementById('to-top')
+  };
+
+  document.getElementById('hero-total').textContent = String(totalSites);
+  document.getElementById('stat-sites').textContent = String(totalSites);
+  document.getElementById('stat-cats').textContent = String(categories.length);
+  document.getElementById('footer-sites').textContent = totalSites + ' sites';
+  document.getElementById('footer-cats').textContent = categories.length + ' categories';
+  els.search.placeholder = window.innerWidth <= 700
+    ? 'Search ' + totalSites + ' sites\u2026'
+    : 'Search ' + totalSites + ' sites \u2014 try \u201cfonts\u201d, \u201cprivacy\u201d, \u201cmaps\u201d\u2026';
+  document.title = 'Awesome Websites — ' + totalSites + ' hand-picked sites in ' + categories.length + ' categories';
+
+  function queryTerms() {
+    var raw = state.query.trim().toLowerCase();
+    if (!raw) return [];
+    return raw.split(/\s+/).filter(Boolean).map(normalize);
+  }
+  function matches(site, terms) {
+    for (var i = 0; i < terms.length; i++) {
+      if (site.search.indexOf(terms[i]) === -1) return false;
+    }
+    return true;
+  }
+  function highlight(text, terms) {
+    var value = String(text);
+    if (!terms.length) return escapeHtml(value);
+    var pattern = terms.slice().sort(function (a, b) { return b.length - a.length; }).map(escapeRegExp).join('|');
+    if (!pattern) return escapeHtml(value);
+    var parts = value.split(new RegExp('(' + pattern + ')', 'gi'));
+    return parts.map(function (part, index) {
+      return index % 2 === 1 ? '<mark>' + escapeHtml(part) + '</mark>' : escapeHtml(part);
+    }).join('');
+  }
+  function countLabel(shown, total) {
+    var base = shown + ' ' + (shown === 1 ? 'site' : 'sites');
+    return shown === total ? base : base + ' of ' + total;
+  }
+  function plural(count, singular, pluralForm) {
+    return count + ' ' + (count === 1 ? singular : pluralForm);
+  }
+
+  function renderChips(terms, activeIndex) {
+    var counts = byCategory.map(function (sites) {
+      return sites.reduce(function (sum, site) { return sum + (matches(site, terms) ? 1 : 0); }, 0);
+    });
+    var allCount = counts.reduce(function (a, b) { return a + b; }, 0);
+    var html = '<button type="button" class="chip" data-cat="all" aria-pressed="' + (activeIndex === null ? 'true' : 'false') + '">All <span class="count">' + allCount + '</span></button>';
+    categories.forEach(function (category, index) {
+      var pressed = activeIndex === index;
+      var empty = counts[index] === 0 ? ' is-empty' : '';
+      html += '<button type="button" class="chip' + empty + '" data-cat="' + index + '" aria-pressed="' + (pressed ? 'true' : 'false') + '">' + escapeHtml(category.name) + ' <span class="count">' + counts[index] + '</span></button>';
+    });
+    els.chips.innerHTML = html;
+  }
+
+  function siteCard(site, terms) {
+    var initial = site.name.trim().charAt(0).toUpperCase() || '?';
+    return '<article class="site-card">' +
+      '<div class="site-top">' +
+        '<span class="monogram" aria-hidden="true">' + escapeHtml(initial) + '</span>' +
+        '<div class="site-heading">' +
+          '<h3><a href="' + escapeHtml(site.url) + '" target="_blank" rel="noopener noreferrer">' + highlight(site.name, terms) + '</a></h3>' +
+          '<span class="domain">' + escapeHtml(site.domain) + '</span>' +
+        '</div>' +
+        '<span class="site-arrow" aria-hidden="true">↗</span>' +
+      '</div>' +
+      '<p class="site-desc">' + highlight(site.description, terms) + '</p>' +
+    '</article>';
+  }
+
+  function render() {
+    var terms = queryTerms();
+    var hasQuery = terms.length > 0;
+    var activeIndex = state.category === 'all' ? null : parseInt(state.category, 10);
+    if (activeIndex !== null && (isNaN(activeIndex) || !categories[activeIndex])) {
+      activeIndex = null;
+      state.category = 'all';
+    }
+
+    els.clearSearch.hidden = state.query.length === 0;
+    els.searchKbd.hidden = state.query.length > 0;
+
+    var filteredByCategory = byCategory.map(function (sites) {
+      return hasQuery ? sites.filter(function (site) { return matches(site, terms); }) : sites;
+    });
+    var totalMatches = filteredByCategory.reduce(function (sum, sites) { return sum + sites.length; }, 0);
+    var visibleCount = 0;
+
+    var sections = [];
+    categories.forEach(function (category, index) {
+      if (activeIndex !== null && index !== activeIndex) return;
+      var sites = filteredByCategory[index];
+      if (!sites.length) return;
+      visibleCount += sites.length;
+      var cards = sites.map(function (site) { return siteCard(site, terms); }).join('');
+      sections.push(
+        '<section class="category" aria-labelledby="cat-' + index + '">' +
+          '<header class="cat-head">' +
+            '<div>' +
+              '<div class="cat-title-row"><span class="cat-num">' + String(index + 1).padStart(2, '0') + '</span><h2 id="cat-' + index + '">' + escapeHtml(category.name) + '</h2></div>' +
+              (category.description ? '<p class="cat-desc">' + escapeHtml(category.description) + '</p>' : '') +
+            '</div>' +
+            '<span class="cat-count">' + countLabel(sites.length, byCategory[index].length) + '</span>' +
+          '</header>' +
+          '<div class="sites-grid">' + cards + '</div>' +
+        '</section>'
+      );
+    });
+
+    renderChips(terms, activeIndex);
+
+    if (!visibleCount) {
+      els.directory.innerHTML = '';
+      els.directory.hidden = true;
+      els.empty.hidden = false;
+      var bits = ['Nothing matches'];
+      if (hasQuery) bits.push('the search \u201c' + escapeHtml(state.query.trim()) + '\u201d');
+      if (activeIndex !== null) bits.push('in ' + escapeHtml(categories[activeIndex].name));
+      els.emptyText.innerHTML = bits.join(' ') + '. Try a different keyword or reset the filters.';
+    } else {
+      els.empty.hidden = true;
+      els.directory.hidden = false;
+      els.directory.innerHTML = sections.join('');
+    }
+
+    var summaryBits = [];
+    if (hasQuery) summaryBits.push('matching \u201c' + escapeHtml(state.query.trim()) + '\u201d');
+    if (activeIndex !== null) summaryBits.push('in ' + escapeHtml(categories[activeIndex].name));
+    if (summaryBits.length) {
+      els.results.innerHTML = 'Showing <strong>' + visibleCount + '</strong> of ' + totalSites + ' ' + summaryBits.join(' ');
+    } else {
+      els.results.innerHTML = 'All <strong>' + totalSites + '</strong> sites · ' + categories.length + ' categories';
+    }
+    document.body.dataset.visible = String(visibleCount);
+  }
+
+  function resetFilters() {
+    state.query = '';
+    state.category = 'all';
+    els.search.value = '';
+    render();
+    els.search.focus();
+  }
+
+  els.search.addEventListener('input', function () {
+    state.query = els.search.value;
+    render();
+  });
+  els.search.addEventListener('search', function () {
+    state.query = els.search.value;
+    render();
+  });
+  els.clearSearch.addEventListener('click', function () {
+    state.query = '';
+    els.search.value = '';
+    render();
+    els.search.focus();
+  });
+  els.reset.addEventListener('click', resetFilters);
+  els.chips.addEventListener('click', function (event) {
+    var button = event.target.closest ? event.target.closest('.chip') : null;
+    if (!button) return;
+    var value = button.getAttribute('data-cat');
+    if (value === state.category) return;
+    state.category = value;
+    render();
+  });
+  document.addEventListener('keydown', function (event) {
+    var target = event.target;
+    var typing = target && (target.tagName === 'INPUT' || target.tagName === 'TEXTAREA' || target.tagName === 'SELECT' || target.isContentEditable);
+    if (event.key === '/' && !typing) {
+      event.preventDefault();
+      els.search.focus();
+      els.search.select();
+    } else if (event.key === 'Escape' && state.query) {
+      event.preventDefault();
+      state.query = '';
+      els.search.value = '';
+      render();
+      els.search.focus();
+    }
+  });
+  var topVisible = false;
+  function updateTopButton() {
+    var shouldShow = window.scrollY > 620;
+    if (shouldShow !== topVisible) {
+      topVisible = shouldShow;
+      els.toTop.classList.toggle('show', shouldShow);
+    }
+  }
+  window.addEventListener('scroll', updateTopButton, { passive: true });
+  updateTopButton();
+
+  render();
+})();
+</script>
+</body>
+</html>

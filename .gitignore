@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+link-report.md
+issue-body.md
