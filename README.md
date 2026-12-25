@@ -249,6 +249,7 @@ Six places that show what this list is about:
 - **[OpenStreetMap](https://www.openstreetmap.org/)** — The free, editable map of the world built by contributors.
 - **[Rome2Rio](https://www.rome2rio.com/)** — Discover routes and transport options between cities and countries.
 - **[Seat61](https://www.seat61.com/)** — Mark Smith's comprehensive guide to train travel in Europe and beyond.
+- **[Smartest Country Games](https://smartestcountrygames.com/)** — Free browser-based 1v1 world trivia duel covering flags, capitals, geography, history, science, and math with Elo-weighted country leaderboards and a daily challenge.
 - **[SunCalc](https://www.suncalc.org/)** — Interactive sun and moon calculator for any location and date.
 - **[Wikivoyage](https://www.wikivoyage.org/)** — Free, collaborative travel guide with practical destination information.
 - **[Windy](https://www.windy.com/)** — Interactive weather maps with wind, rain, waves, and forecast layers.
