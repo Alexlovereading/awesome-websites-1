@@ -5,7 +5,8 @@ Rules:
   * 2xx/3xx            -> ok
   * 401/403/405/406/429/451/999 -> protected (bot protection, not a dead link)
   * 5xx                -> server warning (transient, not counted as dead)
-  * other 4xx / unreachable after retries -> dead (exit code 1)
+  * timeouts / connection failures after retries -> unreachable warning (not counted as dead)
+  * other 4xx / DNS resolution failures -> dead (exit code 1)
 
 Uses only the Python standard library. Falls back to curl when the system has
 it and urllib cannot complete a request (TLS quirks, HTTP/2-only hosts, ...).
@@ -17,6 +18,7 @@ import concurrent.futures
 import http.client
 import os
 import re
+import socket
 import ssl
 import subprocess
 import sys
@@ -93,8 +95,16 @@ def classify(status: int) -> str:
     return "dead"
 
 
-def build_result(target: dict, status: int | None, final_url: str | None, detail: str, via: str) -> dict:
-    state = classify(status) if status is not None else "dead"
+def build_result(
+    target: dict,
+    status: int | None,
+    final_url: str | None,
+    detail: str,
+    via: str,
+    state: str | None = None,
+) -> dict:
+    if state is None:
+        state = classify(status) if status is not None else "dead"
     return {
         **target,
         "status": status,
@@ -117,7 +127,7 @@ def urllib_request(url: str, timeout: float) -> tuple[int, str]:
         return int(status), response.geturl()
 
 
-def curl_request(url: str, timeout: float) -> tuple[int | None, str | None, str | None]:
+def curl_request(url: str, timeout: float) -> tuple[int | None, str | None, str | None, int | None]:
     command = [
         "curl",
         "-sS",
@@ -129,7 +139,7 @@ def curl_request(url: str, timeout: float) -> tuple[int | None, str | None, str 
         "--max-time",
         str(timeout),
         "--connect-timeout",
-        str(min(10, timeout)),
+        str(min(20, timeout)),
         "--compressed",
         "-A",
         USER_AGENT,
@@ -140,9 +150,9 @@ def curl_request(url: str, timeout: float) -> tuple[int | None, str | None, str 
             command, capture_output=True, text=True, timeout=timeout + 15, check=False
         )
     except FileNotFoundError:
-        return None, None, "curl not installed"
+        return None, None, "curl not installed", None
     except subprocess.TimeoutExpired:
-        return None, None, "curl timed out"
+        return None, None, "curl timed out", 28
 
     output = result.stdout.strip()
     parts = output.split(" ", 1) if output else []
@@ -150,13 +160,14 @@ def curl_request(url: str, timeout: float) -> tuple[int | None, str | None, str 
     final_url = parts[1].strip() if len(parts) > 1 else url
     if code == 0:
         error = (result.stderr or f"curl exit {result.returncode}").strip().splitlines()
-        return None, None, error[-1] if error else "no HTTP response"
-    return code, final_url, None
+        return None, None, error[-1] if error else "no HTTP response", result.returncode
+    return code, final_url, None, 0
 
 
 def check_url(target: dict, timeout: float) -> dict:
     url = target["url"]
     last_error = "unknown error"
+    dns_failure = False
 
     for attempt in range(2):
         try:
@@ -179,20 +190,28 @@ def check_url(target: dict, timeout: float) -> dict:
         except (urllib.error.URLError, TimeoutError, OSError, ssl.SSLError, http.client.HTTPException) as exc:
             reason = getattr(exc, "reason", exc)
             last_error = str(reason) or exc.__class__.__name__
+            dns_failure = isinstance(reason, socket.gaierror) or isinstance(exc, socket.gaierror)
             if attempt == 0:
                 time.sleep(0.8)
 
-    status, final_url, curl_error = curl_request(url, timeout)
-    if status is not None:
-        if 500 <= status < 600:
-            time.sleep(0.8)
-            retry_status, retry_url, _ = curl_request(url, timeout)
-            if retry_status is not None:
-                status, final_url = retry_status, retry_url
-        return build_result(target, status, final_url, f"HTTP {status}", "curl")
+    curl_error = None
+    curl_exit: int | None = None
+    for curl_attempt in range(2):
+        status, final_url, curl_error, curl_exit = curl_request(url, timeout)
+        if status is not None:
+            if 500 <= status < 600 and curl_attempt == 0:
+                time.sleep(0.8)
+                continue
+            return build_result(target, status, final_url, f"HTTP {status}", "curl")
+        if curl_attempt == 0:
+            time.sleep(1.0)
 
     detail = f"unreachable: {curl_error or last_error}"
-    return build_result(target, None, None, detail, "curl")
+    # Hosts that time out or refuse connections from CI runners are flagged as warnings,
+    # not dead links. Only a definite DNS failure counts as dead when no HTTP status exists.
+    is_dns_failure = curl_exit == 6 or dns_failure
+    state = "dead" if is_dns_failure else "unreachable"
+    return build_result(target, None, None, detail, "curl", state=state)
 
 
 def escape_cell(value: object) -> str:
@@ -207,7 +226,7 @@ def format_result(result: dict) -> str:
 
 
 def render_report(results: list[dict], readme_label: str) -> str:
-    counts = {"ok": 0, "protected": 0, "server": 0, "dead": 0}
+    counts = {"ok": 0, "protected": 0, "server": 0, "unreachable": 0, "dead": 0}
     for result in results:
         counts[result["state"]] += 1
 
@@ -217,7 +236,8 @@ def render_report(results: list[dict], readme_label: str) -> str:
         "",
         f"Checked **{len(results)}** unique external links in `{readme_label}` on {now}: "
         f"**{counts['ok']} OK**, **{counts['protected']} protected**, "
-        f"**{counts['server']} server warnings**, **{counts['dead']} dead**.",
+        f"**{counts['server']} server warnings**, **{counts['unreachable']} unreachable**, "
+        f"**{counts['dead']} dead**.",
         "",
     ]
 
@@ -243,6 +263,19 @@ def render_report(results: list[dict], readme_label: str) -> str:
         lines.append("| Site | URL | Result |")
         lines.append("| :--- | :--- | :--- |")
         for result in server:
+            lines.append(
+                f"| **{escape_cell(result['name'])}** | {escape_cell(result['url'])} "
+                f"| {escape_cell(format_result(result))} |"
+            )
+        lines.append("")
+
+    unreachable = [r for r in results if r["state"] == "unreachable"]
+    if unreachable:
+        lines.append("## Unreachable / timeouts (not counted as dead)")
+        lines.append("")
+        lines.append("| Site | URL | Result |")
+        lines.append("| :--- | :--- | :--- |")
+        for result in unreachable:
             lines.append(
                 f"| **{escape_cell(result['name'])}** | {escape_cell(result['url'])} "
                 f"| {escape_cell(format_result(result))} |"
@@ -300,7 +333,7 @@ def main() -> int:
 
     order = {target["url"]: index for index, target in enumerate(targets)}
     results.sort(key=lambda item: order.get(item["url"], 0))
-    counts = {"ok": 0, "protected": 0, "server": 0, "dead": 0}
+    counts = {"ok": 0, "protected": 0, "server": 0, "unreachable": 0, "dead": 0}
     for result in results:
         counts[result["state"]] += 1
 
@@ -311,8 +344,8 @@ def main() -> int:
 
     print(
         f"Done: {counts['ok']} OK, {counts['protected']} protected, "
-        f"{counts['server']} server warnings, {counts['dead']} dead "
-        f"(of {len(results)} links)."
+        f"{counts['server']} server warnings, {counts['unreachable']} unreachable, "
+        f"{counts['dead']} dead (of {len(results)} links)."
     )
     if counts["dead"]:
         print("Dead links found:", file=sys.stderr)
