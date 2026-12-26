@@ -52,6 +52,7 @@ Six places that show what this list is about:
 - **[arXiv](https://arxiv.org/)** — Open-access preprints in physics, mathematics, computer science, and related fields.
 - **[CS50](https://cs50.harvard.edu/x/)** — Harvard's free introduction to computer science and the art of programming.
 - **[Google Scholar](https://scholar.google.com/)** — Search scholarly literature across disciplines and sources.
+- **[GradeCalculator.top](https://gradecalculator.top/)** — Suite of 26 client-side grade, final exam, EZ Grader, curve, and GPA calculators covering weighted/unweighted US scales and official university rules, with no login or cookies.
 - **[Internet Archive](https://archive.org/)** — Nonprofit digital library of books, media, software, and archived web pages.
 - **[Khan Academy](https://www.khanacademy.org/)** — Free lessons and practice exercises across math, science, economics, and more.
 - **[MIT OpenCourseWare](https://ocw.mit.edu/)** — Free lecture notes, exams, and videos from thousands of MIT courses.
