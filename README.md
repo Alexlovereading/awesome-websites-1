@@ -1,13 +1,13 @@
 <div align="center">
-  <img src="assets/hero.svg" width="100%" alt="Awesome Websites — 143 hand-picked sites in 10 categories, curated by @kevxcode. Curated, not exhaustive." />
+  <img src="assets/hero.svg" width="100%" alt="Awesome Websites — 144 hand-picked sites in 10 categories, curated by @kevxcode. Curated, not exhaustive." />
 </div>
 
-A hand-curated directory of **143** useful, inspiring and trustworthy websites for learning, building, creating and exploring — sorted into ten clear categories, every link chosen on purpose.
+A hand-curated directory of **144** useful, inspiring and trustworthy websites for learning, building, creating and exploring — sorted into ten clear categories, every link chosen on purpose.
 
 > [!NOTE]
 > **Curated, not exhaustive.** Every entry was chosen for quality and utility. Sections are sorted alphabetically. Some sites offer optional paid plans or limited free tiers, and every link is direct and non-affiliate.
 
-**Browse online:** [kevxcode.github.io/awesome-websites](https://kevxcode.github.io/awesome-websites/) — a searchable, filterable view of all 143 sites with category filters and instant search. External links are checked weekly by the [Link check](.github/workflows/link-check.yml) workflow.
+**Browse online:** [kevxcode.github.io/awesome-websites](https://kevxcode.github.io/awesome-websites/) — a searchable, filterable view of all 144 sites with category filters and instant search. External links are checked weekly by the [Link check](.github/workflows/link-check.yml) workflow.
 
 ## Contents
 
@@ -22,8 +22,8 @@ A hand-curated directory of **143** useful, inspiring and trustworthy websites f
 | 07 | [News, Ideas & Long Reads](#news-ideas--long-reads) | Reporting, analysis, and essays worth making time for. | 19 |
 | 08 | [Utilities & Everyday Tools](#utilities--everyday-tools) | Small browser tools that solve common problems quickly. | 19 |
 | 09 | [Open Source & Communities](#open-source--communities) | Places to host code, discover projects, and learn from other builders. | 10 |
-| 10 | [Maps, Travel & Exploration](#maps-travel--exploration) | Maps, routes, weather, and guides for navigating the world. | 9 |
-| | **Total** | **Ten categories, one carefully kept list** | **143** |
+| 10 | [Maps, Travel & Exploration](#maps-travel--exploration) | Maps, routes, weather, and guides for navigating the world. | 10 |
+| | **Total** | **Ten categories, one carefully kept list** | **144** |
 
 ## Start here
 
@@ -252,6 +252,7 @@ Six places that show what this list is about:
 - **[OpenStreetMap](https://www.openstreetmap.org/)** — The free, editable map of the world built by contributors.
 - **[Rome2Rio](https://www.rome2rio.com/)** — Discover routes and transport options between cities and countries.
 - **[Seat61](https://www.seat61.com/)** — Mark Smith's comprehensive guide to train travel in Europe and beyond.
+- **[Smartest Country Games](https://smartestcountrygames.com/)** — Free browser-based 1v1 world trivia duel covering flags, capitals, geography, history, science, and math with Elo-weighted country leaderboards and a daily challenge.
 - **[SunCalc](https://www.suncalc.org/)** — Interactive sun and moon calculator for any location and date.
 - **[Wikivoyage](https://www.wikivoyage.org/)** — Free, collaborative travel guide with practical destination information.
 - **[Windy](https://www.windy.com/)** — Interactive weather maps with wind, rain, waves, and forecast layers.
@@ -266,4 +267,4 @@ Spotted a dead link or know a site that deserves a place here? Open an issue or 
 
 Curated and maintained by [@kevxcode](https://github.com/kevxcode).
 
-<div align="center"><sub>143 sites · 10 categories · 0 affiliate links</sub></div>
+<div align="center"><sub>144 sites · 10 categories · 0 affiliate links</sub></div>
