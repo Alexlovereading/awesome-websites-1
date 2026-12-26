@@ -214,6 +214,7 @@ Six places that show what this list is about:
 - **[PDF24](https://www.pdf24.org/en/)** — Free browser and desktop tools for merging, converting, and editing PDFs.
 - **[QR Code Monkey](https://www.qrcode-monkey.com/)** — Custom QR code generator with high-resolution export options.
 - **[RandomMovie](https://randommovie.app/)** — Free, no-login random movie and TV picker with genre, decade, and streaming filters, group swipe rooms, and a daily movie quiz.
+- **[SoundboardTap](https://soundboardtap.com/)** — Free zero-latency browser soundboard with 376+ Web Audio synthesized presets, a custom sound pad mixer, and client-side 16-bit WAV export with no login required.
 - **[Speedtest by Ookla](https://www.speedtest.net/)** — Measure internet connection speed, latency, and jitter.
 - **[Squoosh](https://squoosh.app/)** — Browser-based image compression with visual quality comparison.
 - **[Time and Date](https://www.timeanddate.com/)** — World clocks, calendars, time zones, and sun and moon data.
