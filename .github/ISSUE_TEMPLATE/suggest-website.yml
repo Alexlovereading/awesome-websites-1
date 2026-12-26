@@ -1,0 +1,79 @@
+name: Suggest a website
+description: Propose a new site for Awesome Websites
+title: "Add <site name> to <category>"
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting a website! Please read the [contributing guide](https://github.com/kevxcode/awesome-websites/blob/main/CONTRIBUTING.md) first so your suggestion fits the list.
+
+  - type: input
+    id: site-name
+    attributes:
+      label: Site name
+      description: The name of the website as it should appear in the list.
+      placeholder: Example
+    validations:
+      required: true
+
+  - type: input
+    id: site-url
+    attributes:
+      label: Site URL
+      description: Direct link to the official site, without affiliate, referral, or tracking parameters.
+      placeholder: https://example.com/
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      description: Which existing category does the site fit best?
+      options:
+        - Learning & Research
+        - Developer Tools & Practice
+        - Design, Typography & Visual Assets
+        - AI & Data
+        - Productivity & Collaboration
+        - Privacy & Security
+        - News, Ideas & Long Reads
+        - Utilities & Everyday Tools
+        - Open Source & Communities
+        - Maps, Travel & Exploration
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Suggested description
+      description: One neutral sentence explaining what the site is and why it is useful. Write it in your own words.
+      placeholder: A free browser tool that ...
+      render: text
+    validations:
+      required: true
+
+  - type: textarea
+    id: why
+    attributes:
+      label: Anything else?
+      description: Optional context, such as what problem the site solves or why it deserves a place on the list.
+      render: text
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: The link goes directly to the official site and has no affiliate, referral, or tracking parameters.
+          required: true
+        - label: The site is free to use, or has a useful free tier (optional paid plans or limits are noted in the description).
+          required: true
+        - label: I searched the list and this website is not already included.
+          required: true
+        - label: The site fits one of the existing categories and is safe for work.
+          required: true
+        - label: I agree to follow the project's Code of Conduct and contributing guidelines.
+          required: true

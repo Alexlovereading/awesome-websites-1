@@ -263,6 +263,12 @@ Six places that show what this list is about:
 
 Spotted a dead link or know a site that deserves a place here? Open an issue or a pull request in [kevxcode/awesome-websites](https://github.com/kevxcode/awesome-websites). Additions should fit an existing category, sit in alphabetical order, and link directly to the site. Quality over quantity.
 
+Read [CONTRIBUTING.md](CONTRIBUTING.md) for the full guidelines, and help keep the community welcoming by following our [Code of Conduct](CODE_OF_CONDUCT.md). Found a security issue? See [SECURITY.md](SECURITY.md). For an accessibility barrier, see [ACCESSIBILITY.md](ACCESSIBILITY.md).
+
+## License
+
+Released under the [MIT License](LICENSE).
+
 ## About
 
 Curated and maintained by [@kevxcode](https://github.com/kevxcode).

@@ -1,0 +1,68 @@
+name: Report a dead link or site problem
+description: Report a broken link, outdated entry, or other problem with a listed website
+title: "[Site problem] <site name>"
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping keep the list healthy! Please fill in as much detail as you can. For security vulnerabilities in this repository, see [SECURITY.md](https://github.com/kevxcode/awesome-websites/blob/main/SECURITY.md) instead.
+
+  - type: input
+    id: site-name
+    attributes:
+      label: Site name
+      description: The name shown in the list.
+      placeholder: Example
+    validations:
+      required: true
+
+  - type: input
+    id: site-url
+    attributes:
+      label: Listed URL
+      description: The URL as it appears in README.md.
+      placeholder: https://example.com/
+    validations:
+      required: true
+
+  - type: dropdown
+    id: problem
+    attributes:
+      label: What is wrong?
+      options:
+        - Link is dead, parked, or no longer resolves
+        - Site redirects to unrelated or malicious content
+        - Site is no longer free to use
+        - Description is inaccurate or outdated
+        - Site moved to a new URL
+        - Duplicate entry
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: What happened when you opened the link or read the entry? Error messages or screenshots are helpful.
+      placeholder: The link returns ...
+      render: text
+    validations:
+      required: true
+
+  - type: input
+    id: suggestion
+    attributes:
+      label: Suggested fix
+      description: Optional — for example, a replacement URL or an updated description.
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: I checked that this entry still appears in README.md.
+          required: true
+        - label: I agree to follow the project's Code of Conduct.
+          required: true
