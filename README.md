@@ -249,6 +249,7 @@ Six places that show what this list is about:
 - **[AllTrails](https://www.alltrails.com/)** — Trail maps, reviews, and guides for hiking and the outdoors.
 - **[Flightradar24](https://www.flightradar24.com/)** — Live flight tracking with aircraft details and global traffic maps.
 - **[Google Earth](https://earth.google.com/web/)** — Explore satellite imagery, 3D terrain, and maps of the planet.
+- **[MapTapGames](https://maptapgames.com/)** — Free daily 3D starry globe geography and history challenge with five daily pins, Haversine great-circle distance scoring, a 36-board archive, and themed packs for landmarks, sports, and flags.
 - **[OpenStreetMap](https://www.openstreetmap.org/)** — The free, editable map of the world built by contributors.
 - **[Rome2Rio](https://www.rome2rio.com/)** — Discover routes and transport options between cities and countries.
 - **[Seat61](https://www.seat61.com/)** — Mark Smith's comprehensive guide to train travel in Europe and beyond.
