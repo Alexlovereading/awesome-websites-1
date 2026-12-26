@@ -215,6 +215,7 @@ Six places that show what this list is about:
 - **[QR Code Monkey](https://www.qrcode-monkey.com/)** — Custom QR code generator with high-resolution export options.
 - **[RandomMovie](https://randommovie.app/)** — Free, no-login random movie and TV picker with genre, decade, and streaming filters, group swipe rooms, and a daily movie quiz.
 - **[Speedtest by Ookla](https://www.speedtest.net/)** — Measure internet connection speed, latency, and jitter.
+- **[SpinWheelSocial](https://spinwheelsocial.com/wheel-of-names)** — Free browser wheel spinner for classrooms, team standups, and giveaways using Web Crypto CSPRNG fairness with shareable wheel links and no sign-up.
 - **[Squoosh](https://squoosh.app/)** — Browser-based image compression with visual quality comparison.
 - **[Time and Date](https://www.timeanddate.com/)** — World clocks, calendars, time zones, and sun and moon data.
 - **[Transform Tools](https://transform.tools/)** — Convert between JSON, TypeScript, GraphQL, HTML, and many other formats.
