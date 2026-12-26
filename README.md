@@ -1,13 +1,13 @@
 <div align="center">
-  <img src="assets/hero.svg" width="100%" alt="Awesome Websites — 142 hand-picked sites in 10 categories, curated by @kevxcode. Curated, not exhaustive." />
+  <img src="assets/hero.svg" width="100%" alt="Awesome Websites — 143 hand-picked sites in 10 categories, curated by @kevxcode. Curated, not exhaustive." />
 </div>
 
-A hand-curated directory of **142** useful, inspiring and trustworthy websites for learning, building, creating and exploring — sorted into ten clear categories, every link chosen on purpose.
+A hand-curated directory of **143** useful, inspiring and trustworthy websites for learning, building, creating and exploring — sorted into ten clear categories, every link chosen on purpose.
 
 > [!NOTE]
 > **Curated, not exhaustive.** Every entry was chosen for quality and utility. Sections are sorted alphabetically. Some sites offer optional paid plans or limited free tiers, and every link is direct and non-affiliate.
 
-**Browse online:** [kevxcode.github.io/awesome-websites](https://kevxcode.github.io/awesome-websites/) — a searchable, filterable view of all 142 sites with category filters and instant search. External links are checked weekly by the [Link check](.github/workflows/link-check.yml) workflow.
+**Browse online:** [kevxcode.github.io/awesome-websites](https://kevxcode.github.io/awesome-websites/) — a searchable, filterable view of all 143 sites with category filters and instant search. External links are checked weekly by the [Link check](.github/workflows/link-check.yml) workflow.
 
 ## Contents
 
@@ -20,10 +20,10 @@ A hand-curated directory of **142** useful, inspiring and trustworthy websites f
 | 05 | [Productivity & Collaboration](#productivity--collaboration) | Note-taking, planning, whiteboards, and research organizers. | 16 |
 | 06 | [Privacy & Security](#privacy--security) | Practical tools and trusted guidance for staying safer online. | 12 |
 | 07 | [News, Ideas & Long Reads](#news-ideas--long-reads) | Reporting, analysis, and essays worth making time for. | 19 |
-| 08 | [Utilities & Everyday Tools](#utilities--everyday-tools) | Small browser tools that solve common problems quickly. | 18 |
+| 08 | [Utilities & Everyday Tools](#utilities--everyday-tools) | Small browser tools that solve common problems quickly. | 19 |
 | 09 | [Open Source & Communities](#open-source--communities) | Places to host code, discover projects, and learn from other builders. | 10 |
 | 10 | [Maps, Travel & Exploration](#maps-travel--exploration) | Maps, routes, weather, and guides for navigating the world. | 9 |
-| | **Total** | **Ten categories, one carefully kept list** | **142** |
+| | **Total** | **Ten categories, one carefully kept list** | **143** |
 
 ## Start here
 
@@ -213,6 +213,7 @@ Six places that show what this list is about:
 - **[JSON Formatter](https://jsonformatter.org/)** — Format, validate, and minify JSON in the browser.
 - **[PDF24](https://www.pdf24.org/en/)** — Free browser and desktop tools for merging, converting, and editing PDFs.
 - **[QR Code Monkey](https://www.qrcode-monkey.com/)** — Custom QR code generator with high-resolution export options.
+- **[RandomMovie](https://randommovie.app/)** — Free, no-login random movie and TV picker with genre, decade, and streaming filters, group swipe rooms, and a daily movie quiz.
 - **[Speedtest by Ookla](https://www.speedtest.net/)** — Measure internet connection speed, latency, and jitter.
 - **[Squoosh](https://squoosh.app/)** — Browser-based image compression with visual quality comparison.
 - **[Time and Date](https://www.timeanddate.com/)** — World clocks, calendars, time zones, and sun and moon data.
@@ -265,4 +266,4 @@ Spotted a dead link or know a site that deserves a place here? Open an issue or 
 
 Curated and maintained by [@kevxcode](https://github.com/kevxcode).
 
-<div align="center"><sub>142 sites · 10 categories · 0 affiliate links</sub></div>
+<div align="center"><sub>143 sites · 10 categories · 0 affiliate links</sub></div>
